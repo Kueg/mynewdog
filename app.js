@@ -1,7 +1,7 @@
 const app = document.querySelector('#app');
 const homeMarkup = app.innerHTML;
 const analytics = window.MyPesAnalytics || { goal() {}, answer() {} };
-const donationUrl = 'https://tips.yandex.ru/guest/payment/9472970';
+const donationUrl = 'https://boosty.to/picshum';
 
 let breedProfiles = [];
 let breedProfilesStatus = 'loading';
